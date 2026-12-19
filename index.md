@@ -292,7 +292,7 @@ a:hover {
 <!-- Chicago → Hanover → New Haven -->
 <div class="skyline">
   <img src="/img/skyline_chicago_hanover_newhaven.png"
-       alt="Line drawing of the Chicago skyline, a stretch of trees, and New Haven's Yale towers, joined by one rolling line">
+       alt="Line drawing of the Chicago skyline, Dartmouth's Baker Tower rising from a stretch of trees, and New Haven's Yale towers, joined by one rolling line">
   <div class="sky-zone" data-sky="chicago" style="left: 0; width: 37.5%;" tabindex="0">
     <span class="sky-label">Chicago · University of Chicago</span>
   </div>

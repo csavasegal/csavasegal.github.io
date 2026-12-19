@@ -451,7 +451,7 @@ permalink: /publications/
 </style>
 
 <div class="page-header">
-  <h1>Research & Publications</h1>
+  <h1>Publications</h1>
 </div>
 
 <p class="page-intro">
